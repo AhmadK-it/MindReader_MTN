@@ -1,0 +1,6 @@
+{
+  "name": "MTN Mind Reader",
+  "description": "An interactive brand activation game that generates a digital twin persona and personalized trivia quiz using AI and voice interaction.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}

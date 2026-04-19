@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  
+  --color-mtn-yellow: #FFCC00;
+  --color-mtn-blue: #004F91;
+  --color-mtn-black: #000000;
+  --color-mtn-white: #FFFFFF;
+  --color-mtn-grey: #F2F2F2;
+
+  --shadow-mtn: 15px 15px 0px #004F91;
+  --shadow-mtn-sm: 8px 8px 0px #004F91;
+}
+
+@layer base {
+  body {
+    @apply bg-mtn-yellow text-mtn-black;
+  }
+}
